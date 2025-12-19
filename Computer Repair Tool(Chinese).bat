@@ -1,0 +1,12 @@
+@echo off
+color 0A
+echo ========================
+echo 系统修复工具(新手版)
+echo ========================
+echo 按回车键开始修复...
+pause >nul
+echo 注意:按Ctrl+C即可退出
+echo 系统修复中...
+sfc /scannow
+echo 系统修复完成，按任意键继续...
+pause >nul
